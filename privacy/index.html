@@ -19,34 +19,35 @@
 <header><div class="bar"><a class="brand" href="/"><img src="/assets/logo.png" alt="PRE logo">POCKET RACE ENGINEER</a></div></header>
 <main>
 <h1>Privacy Policy</h1>
-<div class="meta">PRE — Pocket Race Engineer · Last updated: 15 December 2026</div>
+<div class="meta">PRE — Pocket Race Engineer · Last updated: 22 December 2026</div>
 <p>PRE (&ldquo;the app&rdquo;) helps track-day drivers log their car and setup, analyse data-logger files and get setup and driving suggestions. This policy explains what data the app uses, where it is kept, and the choices you have.</p>
 
 <h2>Who we are</h2>
 <p>The app is operated by P4SEC Bili&#351;im Dan&#305;&#351;manl&#305;k A.&#350;., Ankara, T&uuml;rkiye (&ldquo;we&rdquo;, &ldquo;us&rdquo;). We are the data controller for the data described here. Contact: <a href="mailto:privacy@p4sec.io">privacy@p4sec.io</a></p>
 
-<h2>Your data stays on your phone by default</h2>
-<p>You can use the app without an account. Your garage, setups, track days, notes and analysis results are stored on your phone only, and the analysis of your data-logger files runs on your phone. Nothing of this reaches us unless you sign in and turn on cloud backup, or publish a lap to the online scoreboard, as described below.</p>
+<h2>Your data is kept on your phone by default</h2>
+<p>Your garage, setups, track days, notes and analysis results are stored on your phone. You can set up your garage without an account. To start a track day and get suggestions you sign in, because the analysis runs on our servers (see &ldquo;Analysis on our servers&rdquo; below). Your records are only kept on our servers if you turn on cloud backup or publish a lap to the online scoreboard, as described below.</p>
 
 <h2>Data we collect when you use these features</h2>
 <ul>
-<li><strong>Account (optional):</strong> your email address, or the identifier Apple or Google gives us when you sign in with them. Sign-in uses a one-time code or Apple / Google; we do not store a password.</li>
+<li><strong>Account (needed for track days and analysis):</strong> your email address, or the identifier Apple or Google gives us when you sign in with them. Sign-in uses a one-time code or Apple / Google; we do not store a password.</li>
 <li><strong>Cloud backup and sync (only if you turn it on):</strong> your cars, their specifications and setup values, track days, lap times, notes, how the car felt and the app&rsquo;s analysis results. Raw data-logger files are not part of the backup.</li>
 <li><strong>Online track scoreboard (only for laps you choose to publish):</strong> the name you enter, your car&rsquo;s make and model, the lap time, date, track, surface, track temperature and tyre type are shown publicly to other users. The data-logger file of that lap (GPS positions, speed and timing) is sent with it and kept so we can check the lap is genuine. Only our administrators can see the file. It is deleted when you remove the lap, when we remove it after review, or when you delete your account.</li>
-<li><strong>Pro track days and purchases:</strong> your plan, how many Pro runs you have used, and your subscription and purchase status from Apple or Google (through our purchase provider). We never see or store your payment card details.</li>
+<li><strong>Pro track days and purchases:</strong> your plan, how many Pro runs you have used, and your subscription and purchase status from Apple or Google (through our purchase provider). We never see or store your payment card details. These records are kept on our servers for every account, whether or not cloud backup is on: they are not part of the backup and are not synced as your data.</li>
+<li><strong>Analysis on our servers:</strong> when you analyse a run, the app sends what the analysis needs: from the data-logger file the time, GPS position, speed, height and satellite columns (or the logger&rsquo;s own lap and g-force columns), and your setup values, the feelings you marked and earlier runs of the day. Our servers work out the result and send it back; they do not store what you sent. We keep only a daily count of requests per account, to stop misuse.</li>
 </ul>
 
-<h2>Data used only on your phone</h2>
+<h2>Data used only on your phone (never sent to us)</h2>
 <ul>
 <li><strong>Location:</strong> if a track&rsquo;s position is not known to the app, it can ask for your phone&rsquo;s location once to look up the weather. The coordinates go only to the weather provider and are not sent to us or stored.</li>
 <li><strong>Photos and camera:</strong> a photo you add to the day-end share card is used on your phone to make the image and is not uploaded or stored by us.</li>
-<li><strong>Microphone:</strong> only when you tap the voice note button, your phone&rsquo;s own speech recognition turns your speech into text. We do not receive or keep audio.</li>
+<li><strong>Microphone:</strong> only when you tap the voice note button, your phone turns your speech into text on the phone itself (on-device recognition, required by the app). If your phone can&rsquo;t do this on the device, the voice note button is not shown. No audio is sent to us, Apple or Google, and we do not keep it.</li>
 </ul>
 <p>We do not collect your contacts, and we do not use advertising or analytics trackers.</p>
 
 <h2>How we use data</h2>
 <ul>
-<li>To provide the features above: cloud backup and sync, the scoreboard and its checks, Pro track days and subscriptions.</li>
+<li>To provide the features above: the analysis and suggestions, cloud backup and sync, the scoreboard and its checks, Pro track days and subscriptions.</li>
 <li>To keep accounts and the scoreboard secure and fair (for example, to detect a lap file that was edited or reused).</li>
 <li>To answer your support requests.</li>
 </ul>
@@ -57,7 +58,7 @@
 
 <h2>Service providers</h2>
 <ul>
-<li><strong>Supabase</strong> &mdash; sign-in, database and file storage for accounts, cloud backup and the scoreboard.</li>
+<li><strong>Supabase</strong> &mdash; sign-in, the servers that run the analysis, and database and file storage for accounts, cloud backup and the scoreboard.</li>
 <li><strong>RevenueCat</strong> &mdash; subscription and purchase status from Apple and Google.</li>
 <li><strong>Apple and Google</strong> &mdash; app distribution, payments and, if you choose them, sign-in.</li>
 <li><strong>Resend</strong> &mdash; sending emails (for example sign-in codes and notices to our administrators).</li>
